@@ -1,0 +1,61 @@
+/opt/miniconda3/envs/base/lib/python3.12/site-packages/pandas/_libs/tslibs/__init__.py:41: InvalidTZPathWarning: Invalid paths specified in PYTHONTZPATH environment variable. Paths should be absolute but found the following relative paths:
+    ./fixed-envs/base/share/zoneinfo
+    ./fixed-envs/base/share/tzinfo
+  from pandas._libs.tslibs.conversion import localize_pydatetime
+[     0s] expression: 1156 samples x 5752 genes
+[     0s] hallmark sets usable: 50 (median size 178)
+[     0s] null pool: 1394 background genes (random transcriptome sample, tested sets removed)
+[     1s] GDSC2: 286 drugs, 636 lines
+[     9s] GDSC1: 378 drugs, 632 lines
+[    20s] platform analysis done
+[    22s] audit 1/50 Notch Signaling                        k= 31 p=0.045
+[    23s] audit 2/50 Hedgehog Signaling                     k= 36 p=0.353
+[    24s] audit 3/50 Angiogenesis                           k= 36 p=0.025
+[    26s] audit 4/50 Pancreas Beta Cells                    k= 40 p=1.000
+[    27s] audit 5/50 Wnt-beta Catenin Signaling             k= 42 p=0.393
+[    29s] audit 6/50 Apical Surface                         k= 44 p=0.005
+[    31s] audit 7/50 Reactive Oxygen Species Pathway        k= 49 p=0.965
+[    32s] audit 8/50 TGF-beta Signaling                     k= 54 p=0.015
+[    34s] audit 9/50 Myc Targets V2                         k= 56 p=0.134
+[    36s] audit 10/50 Cholesterol Homeostasis                k= 74 p=0.667
+[    39s] audit 11/50 IL-6/JAK/STAT3 Signaling               k= 87 p=0.100
+[    42s] audit 12/50 Protein Secretion                      k= 96 p=0.970
+[    45s] audit 13/50 Interferon Alpha Response              k= 97 p=0.995
+[    49s] audit 14/50 Androgen Response                      k= 99 p=0.219
+[    51s] audit 15/50 Pperoxisome                            k=104 p=1.000
+[    53s] audit 16/50 PI3K/AKT/mTOR  Signaling               k=105 p=0.930
+[    55s] audit 17/50 Bile Acid Metabolism                   k=111 p=0.433
+[    57s] audit 18/50 Unfolded Protein Response              k=112 p=0.353
+[    60s] audit 19/50 Spermatogenesis                        k=132 p=0.677
+[    63s] audit 20/50 Coagulation                            k=136 p=0.005
+[    67s] audit 21/50 UV Response Dn                         k=143 p=0.005
+[    70s] audit 22/50 DNA Repair                             k=148 p=0.756
+[    74s] audit 23/50 Fatty Acid Metabolism                  k=155 p=1.000
+[    78s] audit 24/50 UV Response Up                         k=158 p=0.995
+[    83s] audit 25/50 Apoptosis                              k=161 p=0.085
+[    89s] audit 26/50 Hypoxia                                k=196 p=0.040
+[    95s] audit 27/50 Estrogen Response Late                 k=196 p=0.005
+[   102s] audit 28/50 Myogenesis                             k=196 p=0.020
+[   108s] audit 29/50 Glycolysis                             k=196 p=0.015
+[   114s] audit 30/50 Interferon Gamma Response              k=197 p=1.000
+[   120s] audit 31/50 Apical Junction                        k=197 p=0.005
+[   127s] audit 32/50 IL-2/STAT5 Signaling                   k=197 p=0.005
+[   133s] audit 33/50 TNF-alpha Signaling via NF-kB          k=198 p=0.005
+[   140s] audit 34/50 Mitotic Spindle                        k=198 p=0.005
+[   146s] audit 35/50 G2-M Checkpoint                        k=198 p=0.005
+[   152s] audit 36/50 Estrogen Response Early                k=198 p=0.005
+[   159s] audit 37/50 mTORC1 Signaling                       k=198 p=0.945
+[   165s] audit 38/50 Myc Targets V1                         k=198 p=0.005
+[   171s] audit 39/50 Oxidative Phosphorylation              k=198 p=1.000
+[   178s] audit 40/50 KRAS Signaling Up                      k=198 p=0.005
+[   184s] audit 41/50 Adipogenesis                           k=199 p=1.000
+[   190s] audit 42/50 Complement                             k=199 p=0.015
+[   197s] audit 43/50 E2F Targets                            k=199 p=0.005
+[   203s] audit 44/50 Epithelial Mesenchymal Transition      k=199 p=0.005
+[   210s] audit 45/50 Xenobiotic Metabolism                  k=199 p=0.005
+[   216s] audit 46/50 p53 Pathway                            k=199 p=0.005
+[   222s] audit 47/50 heme Metabolism                        k=199 p=0.920
+[   229s] audit 48/50 KRAS Signaling Dn                      k=199 p=0.109
+[   235s] audit 49/50 Inflammatory Response                  k=200 p=0.030
+[   241s] audit 50/50 Allograft Rejection                    k=200 p=0.303
+[   242s] done

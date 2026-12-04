@@ -1,0 +1,16 @@
+/opt/miniconda3/envs/base/lib/python3.12/site-packages/pandas/_libs/tslibs/__init__.py:41: InvalidTZPathWarning: Invalid paths specified in PYTHONTZPATH environment variable. Paths should be absolute but found the following relative paths:
+    ./fixed-envs/base/share/zoneinfo
+    ./fixed-envs/base/share/tzinfo
+  from pandas._libs.tslibs.conversion import localize_pydatetime
+[    1s] screen: 636 lines, 5752 genes, 286 drugs, pool 1394
+[    3s] calibration 0/50
+[   22s] calibration 10/50
+[   42s] calibration 20/50
+[   68s] calibration 30/50
+[  101s] calibration 40/50
+[  119s] type I error at 0.05: 0.060
+Traceback (most recent call last):
+  File "/project/results/signull/demo/run_extra.py", line 55, in <module>
+    null = s.null(24, seed=7, ref_genes=m6a_genes, **cfg)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Screen.null() got an unexpected keyword argument 'match'

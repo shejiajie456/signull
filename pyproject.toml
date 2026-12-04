@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signull"
+version = "0.2.0"
+description = "Competitive-null calibration for gene-phenotype association screens"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+authors = [{name = "Jiajie She", email = "jiajie@szpu.edu.cn"}]
+dependencies = ["numpy>=1.23", "pandas>=1.5", "scipy>=1.9"]
+
+[project.optional-dependencies]
+plot = ["matplotlib>=3.6"]
+
+[project.scripts]
+signull = "signull.cli:main"
+
+[tool.setuptools]
+packages = ["signull"]

@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use signull, please cite the article below."
+title: "Signull: competitive-null calibration for gene-phenotype association screens"
+type: software
+authors:
+  - family-names: She
+    given-names: Jiajie
+    orcid: "https://orcid.org/0000-0003-4286-6411"
+    affiliation: "School of Food and Drug, Shenzhen Polytechnic University"
+version: 0.3.0
+date-released: "2026-12-03"
+license: MIT
+repository-code: "https://github.com/shejiajie456/signull"
+keywords:
+  - gene set testing
+  - competitive null
+  - pharmacogenomics
+  - reproducibility
