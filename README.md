@@ -15,6 +15,23 @@ answer is **yes for almost everything** — including random gene sets.
 gene sets of the same size, matched on expression level, and reports what "chance" looks
 like.
 
+## What is in the repository
+
+```
+signull/          the package (core, report, CLI)
+tests/            smoke tests on synthetic data
+demo/run_demo.py  the analysis behind Section 3, runs in 9 s on one core
+demo/fetch_data.py  rebuilds data/ from cBioPortal, Sanger and figshare
+data/             the matrices behind the paper, gzipped (11 MB)
+figures/          Figures 1-6 and Supplementary Figure S1
+manuscript/       Word and PDF draft, LaTeX builder, number checker
+```
+
+`data/expression.csv.gz` holds 636 cell lines by 5,752 genes; `data/gdsc2_lnic50.csv.gz`,
+`data/gdsc1_lnic50.csv.gz` and `data/prism_auc.csv.gz` hold the three response panels.
+The demo reproduces the numbers in the paper to the third digit; small differences come
+from rounding in the shipped matrices.
+
 ## Quick start
 
 ```bash
