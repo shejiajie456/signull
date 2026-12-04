@@ -23,8 +23,6 @@ tests/            smoke tests on synthetic data
 demo/run_demo.py  the analysis behind Section 3, runs in 9 s on one core
 demo/fetch_data.py  rebuilds data/ from cBioPortal, Sanger and figshare
 data/             the matrices behind the paper, gzipped (11 MB)
-figures/          Figures 1-6 and Supplementary Figure S1
-manuscript/       Word and PDF draft, LaTeX builder, number checker
 ```
 
 `data/expression.csv.gz` holds 636 cell lines by 5,752 genes; `data/gdsc2_lnic50.csv.gz`,
